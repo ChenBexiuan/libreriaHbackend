@@ -1,0 +1,11 @@
+target/
+data/
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+*.log
+.DS_Store
+Thumbs.db
